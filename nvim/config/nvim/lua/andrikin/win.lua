@@ -830,7 +830,7 @@ if executable('pandoc') then
                 'docx',
                 '--resource-path=' .. vim.env.PANDOC_DATA_DIRS,
                 '--reference-doc=cgm-carta.docx',
-                '--template=cgm-ci.openxml',
+                '--template=ci.openxml',
                 '-o',
                 doc,
                 md,
