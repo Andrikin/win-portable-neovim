@@ -780,20 +780,11 @@ vim.env.OUTPUT_CHARSET= 'CP1252'
 -- READ: https://rnwest.engineer/auto-generate-docx-with-pandoc/
 -- templates for pandoc
 local git_projetos = vim.fs.joinpath(vim.env.USERPROFILE, 'Documents', 'nvim', 'projetos')
-local pandoc_templates = vim.fs.joinpath(git_projetos, 'pandoc-templates')
-local cgm_pandoc_templates = vim.fs.joinpath(git_projetos, 'cgm-pandoc')
+local cgm_pandoc = vim.fs.joinpath(git_projetos, 'cgm-pandoc')
 if executable('pandoc') then
-    if vim.uv.fs_stat(pandoc_templates) then
+    if vim.uv.fs_stat(cgm_pandoc) then
         vim.env.PANDOC_DATA_DIRS = not vim.env.PANDOC_DATA_DIRS and
-            pandoc_templates or vim.env.PANDOC_DATA_DIRS .. ';' .. pandoc_templates
-    else
-        vim.print('pandoc-templates: instalar templates do Pandoc em "Projetos"')
-        vim.print('pandoc-templates: https://github.com/jgm/pandoc-templates.git')
-    end
-    if vim.uv.fs_stat(cgm_pandoc_templates) then
-        vim.env.PANDOC_DATA_DIRS = not vim.env.PANDOC_DATA_DIRS and
-            cgm_pandoc_templates or vim.env.PANDOC_DATA_DIRS .. ';' ..
-            cgm_pandoc_templates
+            cgm_pandoc or cgm_pandoc
     else
         vim.print('pandoc-templates: instalar templates da CGM.')
         vim.print('pandoc-templates: https://github.com/Andrikin/cgm-pandoc.git')
