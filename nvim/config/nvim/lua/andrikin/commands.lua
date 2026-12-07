@@ -113,7 +113,8 @@ command('Snippets',
 command('Imprimir',
     function(opts)
         local arquivo = opts.fargs[1]
-        local printer = opts.fargs[2] or '\\\\printserver\\CI-OUVIDORIA'
+        -- local printer = opts.fargs[2] or '\\\\printserver\\CI-OUVIDORIA'
+        local printer = opts.fargs[2] or '\\\\printserver\\CI-CONTROLADORIA'
         if not arquivo then
             print('Não foi informado arquivo para impressão. Abortando')
             return
