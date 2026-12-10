@@ -198,7 +198,7 @@ require('blink.cmp').setup({
             'score',
             'sort_text',
         },
-        implementation = "lua",
+        implementation = "prefer_rust_with_warning",
     },
     keymap = {
         preset = 'default',
