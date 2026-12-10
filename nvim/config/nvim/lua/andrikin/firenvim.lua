@@ -178,14 +178,14 @@ vim.keymap.set('v', '<a-k>', ":<c-u>'<,'>m'<-2<cr>gv", {silent = true})
 vim.keymap.set('v', '<a-j>', ":<c-u>'<,'>m'>+1<cr>gv", {silent = true})
 
 -- CURSOR: move one to left or right
-vim.keymap.set('c', '<a-n>', '<left>')
-vim.keymap.set('c', '<a-p>', '<right>')
+vim.keymap.set('c', '<a-n>', '<right>')
+vim.keymap.set('c', '<a-p>', '<left>')
 -- CURSOR: move one word to left or right
 vim.keymap.set('c', '<a-b>', '<s-left>')
 vim.keymap.set('c', '<a-f>', '<s-right>')
 -- CURSOR: move one to left or right
-vim.keymap.set('i', '<a-n>', '<left>')
-vim.keymap.set('i', '<a-p>', '<right>')
+vim.keymap.set('i', '<a-n>', '<right>')
+vim.keymap.set('i', '<a-p>', '<left>')
 -- CURSOR: move one word to left or right
 vim.keymap.set('i', '<a-b>', '<s-left>')
 vim.keymap.set('i', '<a-f>', '<s-right>')
