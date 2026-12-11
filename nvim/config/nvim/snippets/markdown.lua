@@ -10,7 +10,7 @@ local fmta = require("luasnip.extras.fmt").fmta
 
 -- Modelos CGM-AUDITORIA
 return {
-    s({trig = 'Solicitacao'},
+    s({trig = 'solicitacao.CMG-AUD'},
         fmta(
 [[
 ---
@@ -38,10 +38,9 @@ instruir o processo de auditoria interna.
     * <>
 
 Nos colocamos a disposição para eventuais esclarecimentos,
-]], {i(1), i(2), i(3), i(4), i(5), i(6, vim.fn.strftime('%Y')), i(7), i(8), i(9), i(10), i(11)}
-        )
+]], {i(1), i(2), i(3), i(4), i(5), i(6, vim.fn.strftime('%Y')), i(7), i(8), i(9), i(10), i(11)})
     ),
-    s({trig = 'Comunicacao'},
+    s({trig = 'comunicacao.CGM-AUD'},
         fmta(
 [[
 ---
@@ -60,8 +59,7 @@ Prezado senhor,
     <>
 
 Nos colocamos a disposição para eventuais esclarecimentos,
-]], {i(1), i(2), i(3), i(4), i(5)}
-        )
+]], {i(1), i(2), i(3), i(4), i(5)})
     ),
 }
 
