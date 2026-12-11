@@ -836,15 +836,16 @@ if executable('pandoc') then
                 end
                 vim.print('Pandoc: conversão concluída. Abrindo documento gerado!')
                 -- open with custom software
-                local wordcraft = vim.fs.joinpath(
-                    vim.env.USERPROFILE, 'Documents', 'wordcraft', 'wordcraft.exe'
-                )
-                if vim.uv.fs_stat(wordcraft) then
-                    vim.system({ wordcraft, doc }, {detach = true})
-                else
-                    vim.print('Pandoc: programa custom não foi localizado.\nAbrindo documento com programa padrão.')
-                    vim.ui.open(doc)
-                end
+                -- local wordcraft = vim.fs.joinpath(
+                --     vim.env.USERPROFILE, 'Documents', 'wordcraft', 'wordcraft.exe'
+                -- )
+                -- if vim.uv.fs_stat(wordcraft) then
+                --     vim.system({ wordcraft, doc }, {detach = true})
+                -- else
+                --     vim.print('Pandoc: programa custom não foi localizado.\nAbrindo documento com programa padrão.')
+                --     vim.ui.open(doc)
+                -- end
+                vim.ui.open(doc)
             end)
         end, { nargs = "?", complete = 'file' }
     )
