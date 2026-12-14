@@ -124,3 +124,14 @@ autocmd('QuickFixCmdPost', {
     callback = function() vim.cmd.lwindow() end
 })
 
+-- https://neovim.io/doc/user/change/#quote_number
+-- Yank-ring: store yanked text in registers 1-9.
+autocmd('TextYankPost', {
+  callback = function()
+    if vim.v.event.operator == 'y' then
+      for i = 9, 1, -1 do -- Shift all numbered registers.
+        vim.fn.setreg(tostring(i), vim.fn.getreg(tostring(i - 1)))
+      end
+    end
+  end,
+})
