@@ -29,6 +29,7 @@ vim.o.hlsearch = true
 -- set linebreak
 -- set wrapmargin = 5
 vim.opt.diffopt:append('algorithm:patience')
+vim.o.wrap = false -- fast in one liner files
 vim.o.shellpipe = '>%s 2>&1' -- vim default
 vim.o.hidden = true
 vim.o.mouse = ''
