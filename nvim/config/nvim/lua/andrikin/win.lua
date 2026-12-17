@@ -853,6 +853,42 @@ else
     vim.print('Pandoc: Realizar instalação de pandoc.')
 end
 
+-- TODO: learn and modify
+-- https://github.com/justinmk/config/blob/master/.config/nvim/init.lua
+-- copy with no fear
+local function config_tabline()
+    _G.andrikin_config = _G.andrikin_config or {}
+    -- 'tabline'
+    vim.cmd[[highlight TabLineSel guibg=bg guifg=fg ctermbg=white ctermfg=black]]
+    _G.andrikin_config.tablabel = function(n)
+        local buflist = vim.fn.tabpagebuflist(n)
+        local winnr = vim.fn.tabpagewinnr(n)
+        local tabdir = vim.fn.getcwd(-1, n)
+        local has_tabdir = vim.fn.getcwd(-1, -1) ~= tabdir
+        if has_tabdir then
+            return ('CWD: %s/'):format(vim.fn.fnamemodify(tabdir, ':t'))
+        end
+        local bufname = vim.fn.bufname(buflist[winnr])
+        local isdir = bufname:sub(#bufname) == '/'
+        local name = vim.fn.fnamemodify(bufname, isdir and ':h:t' or ':t') .. (isdir and '/' or '')
+        name = name:len() > 20 and name:sub(1, 20) .. '…' or name
+        return name == '' and 'No Name' or ' ' .. name
+    end
+    _G.andrikin_config.tabline = function()
+        local s = ''
+        for i = 1, vim.fn.tabpagenr('$') do
+            -- Highlight group.
+            local hlgroup = (i == vim.fn.tabpagenr() and '%#TabLineSel#' or '%#TabLine#')
+            -- %T: set the tabpage number (for mouse clicks).
+            s = s .. ('%s%%%dT %%{v:lua.andrikin_config.tablabel(%d)} '):format(hlgroup, i, i)
+        end
+        -- After last tab: Fill with TabLineFill. Reset tabpage nr. Right-align the "close" (X) button.
+        return s .. '%#TabLineFill#%T%=%#TabLine#%999XX'
+    end
+  vim.go.tabline='%!v:lua.andrikin_config.tabline()'
+end
+config_tabline()
+
 -- iniciar sessão neovim em Desktop
 vim.cmd.cd(vim.fs.joinpath(vim.env.USERPROFILE, '/Desktop'))
 
