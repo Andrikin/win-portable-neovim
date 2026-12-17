@@ -16,6 +16,7 @@ desktop.ini
 .wget-hsts
 .nvimlog
 dirvish.log
+.minttyrc
 
 nvim/share/applications/
 nvim/share/icons/
