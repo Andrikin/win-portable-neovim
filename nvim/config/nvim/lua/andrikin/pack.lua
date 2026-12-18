@@ -25,6 +25,7 @@ vim.pack.add({
     'https://github.com/neovim/nvim-lspconfig.git',
     { src = 'https://github.com/Saghen/blink.cmp', version = 'v1' },
     -- blink.cmp dependency - v2
+    -- 'https://github.com/Saghen/blink.cmp'
     -- 'https://github.com/Saghen/blink.lib',
     'https://github.com/rafamadriz/friendly-snippets.git',
     'https://github.com/L3MON4D3/LuaSnip.git',
