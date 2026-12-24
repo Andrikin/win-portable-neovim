@@ -4,7 +4,7 @@ local command = vim.api.nvim_create_user_command
 
 command('Projetos',
     function()
-        vim.cmd.Dirvish(vim.fs.joinpath(
+        vim.cmd.edit(vim.fs.joinpath(
             vim.fs.dirname(vim.env.HOME),
             'projetos'
         ))
@@ -13,7 +13,7 @@ command('Projetos',
 
 command('InicializacaoWindows',
     function()
-        vim.cmd.Dirvish(vim.fs.joinpath(
+        vim.cmd.edit(vim.fs.joinpath(
             vim.env.APPDATA,
             '/Microsoft/Windows/Start Menu/Programs/Startup'
         ))
@@ -22,7 +22,7 @@ command('InicializacaoWindows',
 
 command('Desktop',
     function()
-        vim.cmd.Dirvish(vim.fs.joinpath(
+        vim.cmd.edit(vim.fs.joinpath(
             vim.env.HOMEDRIVE .. vim.env.HOMEPATH,
             'Desktop'
         ))
@@ -31,7 +31,7 @@ command('Desktop',
 
 command('Downloads',
     function()
-        vim.cmd.Dirvish(vim.fs.joinpath(
+        vim.cmd.edit(vim.fs.joinpath(
             vim.env.HOMEDRIVE .. vim.env.HOMEPATH,
             'Downloads'
         ))
@@ -40,7 +40,7 @@ command('Downloads',
 
 command('Documents',
     function()
-        vim.cmd.Dirvish(vim.fs.joinpath(
+        vim.cmd.edit(vim.fs.joinpath(
             vim.env.HOMEDRIVE .. vim.env.HOMEPATH,
             'Documents'
         ))
@@ -51,7 +51,7 @@ command('RedeLocal',
     function()
         local andre = 'T:/12-Diretoria de Auditoria/Servidor - André Aguiar'
         if vim.fn.isdirectory(andre) == 1 then
-            vim.cmd.Dirvish(andre)
+            vim.cmd.edit(andre)
         else
             vim.print('Dirvish: diretório não existe!')
         end
@@ -62,7 +62,7 @@ command('AuditoriaDiretorio',
     function()
         local auditoria = 'T:/12-Diretoria de Auditoria'
         if vim.fn.isdirectory(auditoria) == 1 then
-            vim.cmd.Dirvish(auditoria)
+            vim.cmd.edit(auditoria)
         else
             vim.print('Dirvish: diretório não existe!')
         end
@@ -73,7 +73,7 @@ command('ComunicacaoInterna',
     function()
         local andre = 'T:/1-Comunicação Interna - C.I/' .. os.date('%Y')
         if vim.fn.isdirectory(andre) == 1 then
-            vim.cmd.Dirvish(andre)
+            vim.cmd.edit(andre)
         else
             vim.print('Dirvish: diretório não existe!')
         end
@@ -89,7 +89,7 @@ command('SysinitEdit',
 -- https://help.libreoffice.org/latest/en-US/text/sbasic/python/python_locations.html?&DbPAR=BASIC&System=WIN
 command('LibreOfficeScripts',
     function()
-        vim.cmd.Dirvish('$APPDATA/LibreOffice/4/user/Scripts')
+        vim.cmd.edit('$APPDATA/LibreOffice/4/user/Scripts')
     end, {}
 )
 
