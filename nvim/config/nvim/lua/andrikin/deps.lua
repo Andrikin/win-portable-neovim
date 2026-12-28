@@ -68,7 +68,7 @@ return {
         link = 'https://github.com/rust-lang/rust-analyzer/releases/download/2026-01-19/rust-analyzer-aarch64-pc-windows-msvc.zip',
     },{
         nome = 'zig',
-        link = 'https://ziglang.org/download/0.16.0/zig-x86_64-windows-0.16.0.zip',
+        link = 'https://ziglang.org/download/0.17.1/zig-x86_64-windows-0.17.1.zip',
     },{
         nome = 'fzf',
         link = 'https://github.com/junegunn/fzf/releases/download/v0.72.0/fzf-0.72.0-windows_amd64.zip',
