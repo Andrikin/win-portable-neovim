@@ -61,5 +61,44 @@ Prezado senhor,
 Nos colocamos a disposição para eventuais esclarecimentos,
 ]], {i(1), i(2), i(3), i(4), i(5)})
     ),
+    s({trig = 'analise.IN17'},
+        fmta(
+[[
+Com relação à liquidação da despesa (Art. 63 da Lei Federal n. 4.320/64), os
+documentos juntados ao processo de auditoria demonstram que todas as notas
+fiscais foram pagas pelo Órgão em sua totalidade descontadas as retenções,
+conforme evidências:
+
+* Planilha orçamentária (SIPE XXXXXXXXXXX, evento XX);
+* Planilha checklist (SIPE XXXXXXXXXXX, evento XX) e;
+* Processos de pagamento relacionado aos exercícios de 202X à 202X (SIPE
+XXXXXXXXXXX, eventos XX e XX).
+
+Outrossim, com relação a juntada de documentos e relatórios a fim de
+encaminhar o documento fiscal para realizar a liquidação da despesa, foi
+possível verificar a ausência de documentos (SIPE XXXXXXXXXXX, eventos XX e
+XX), relacionados a seguir:
+
+**Nota Fiscal nº XXXXX - período apurado referente ao mês de competência
+01/XXXX**
+
+1. Comprovante de pagamento bancário;
+2. Ordem de pagamento assinada pelo ordenador da despesa - Lei 4.320/64, art. 64;
+3. Nota fiscal de prestação de serviços assinada pelo fiscal e pelo ordenador da despesa - IN n. 17/CMA/2010 art. 117, VI, e;
+4. Documento de autenticidade da nota fiscal - IN n. 17/CMA/2010 art. 117, VI, c;
+5. Documento de recebimento de documento fiscal;
+6. Documento de aviso de movimento - subempenho;
+7. Relatório de fiscalização emitido pelo fiscal - IN n. 17/CMA/2010 art. 117, IV e X;
+8. Boletim físico financeiro de acompanhamento do Contrato assinado pelo fiscal;
+9. Documento relatório de operação fornecido pela Contratada;
+10. CND Municipal válida (onde o serviço foi prestado) - IN n. 17/CMA/2010 art. 71;
+11. CND Municipal válida (local da sede da empresa) - IN n. 17/CMA/2010 art. 71;
+12. CND Estadual válida - IN n. 17/CMA/2010 art. 71;
+13. CND Federal válida - IN n. 17/CMA/2010 art. 71;
+14. CND Trabalhista válida - IN n. 17/CMA/2010 art. 71;
+15. Certificado de regularidade do FGTS - IN n. 17/CMA/2010 art. 71.
+
+]], {})
+    ),
 }
 
