@@ -201,7 +201,7 @@ vim.cmd.highlight('link MCursor Cursor')
 
 -- TODO: learn and modify
 -- https://github.com/justinmk/config/blob/master/.config/nvim/init.lua
--- copy with no fear
+-- copied with no fear
 local function config_tabline()
     _G.andrikin_config = _G.andrikin_config or {}
     -- 'tabline'
