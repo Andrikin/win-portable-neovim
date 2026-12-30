@@ -58,7 +58,7 @@ command('RedeLocal',
     end, {}
 )
 
-command('AuditoriaDiretorio',
+command('Auditoria',
     function()
         local auditoria = 'T:/12-Diretoria de Auditoria'
         if vim.fn.isdirectory(auditoria) == 1 then
